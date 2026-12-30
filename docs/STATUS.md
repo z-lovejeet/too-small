@@ -13,3 +13,7 @@ npm run test:e2e
 ## Prompt 0
 
 [GitHub Pages](https://z-lovejeet.github.io/too-small/) served the opening page after the checks and deployment succeeded. Phone verification is pending. Next, test the maths and answer rules.
+
+## Prompt 1
+
+Card conversion, apparent widths, ring geometry and all answer paths have unit tests. The drawn opening allows for objects looking wider from above. E1 to E13 have source links. Link format checks do not verify the underlying evidence. Next, set the size and show the first look.
