@@ -14,7 +14,7 @@ export function Ring({display,kind,official=false}:{display:Display,kind:RingKin
  const {outer,band,inner}=ringPx(kind,display.scale)
  const half=outer/2
  return <svg className={'ring '+kind} role="img" aria-label="Red ring" width={outer} height={outer}>
-  <circle cx={half} cy={half} r={(inner+band)/2} strokeWidth={band} fill="none" stroke="var(--red)"/>
+  <circle style={{'--initial-radius': (ringPx('any',display.scale).inner+band)/2+'px'} as React.CSSProperties} cx={half} cy={half} r={(inner+band)/2} strokeWidth={band} fill="none" stroke="var(--red)"/>
   {official&&<circle cx={half} cy={half} r={ringPx('official',display.scale).inner/2+1} strokeWidth="2" strokeDasharray="6 5" fill="none" stroke="var(--ink)"/>}
  </svg>
 }

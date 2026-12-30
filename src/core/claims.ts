@@ -65,3 +65,34 @@ export const claims = {
     url: 'https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx',
   },
 } as const
+
+export const explanation = {
+ text: 'It fits the stricter ring that researchers proposed. The official test is smaller, and 23% of deaths from small objects involved things that passed it.',
+ url:claims.E3.url, label:claims.E3.label
+}
+export const dangers={
+ Battery:{text:"Dangerous at any size. A swallowed button battery can burn a child's throat in as little as two hours.",urgent:'Swallowed? Get emergency care now.',after:'Keep these devices away unless the battery door has a screw.',url:'https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Button-Cell-Coin-Battery-Information-Center'},
+ Magnet:{text:'Two swallowed magnets can pull together inside the body.',urgent:'Swallowed? Get medical help now.',url:'https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets'},
+ Balloon:{text:'The ring cannot judge a balloon. It moulds to the throat. Keep empty balloons away from children under 8. Throw broken pieces away at once.',url:'https://www.cpsc.gov/s3fs-public/5087.pdf'},
+ 'Water beads':{text:'They keep growing inside the body. Remove them from homes with children.',urgent:'Swallowed? Get medical help now.',url:'https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Water-Beads-Information-Center'},
+ Food:{text:'Cut it to this size or smaller',after:'Under 4: no nuts, popcorn or hard sweets. Chop grapes and hot dogs into tiny pieces.',url:claims.E13.url},
+}
+export const emergency={
+ title:'Cannot cry, cough or breathe? Shout for help. Have someone call emergency now.',
+ steps:[
+ ['Baby under 1','5 back blows, then 5 chest thrusts with the heel of one hand. Repeat.'],
+ ['Child over 1','5 back blows, then 5 thrusts above the belly button. Repeat.'],
+ ['Goes limp','start CPR, and call if nobody has.'],
+ ],
+ warning:'Do not put a finger in the mouth unless you can see the object.',
+ calls:[['112','India, Europe'],['911','Canada, US'],['999','UK']],
+ sources:[['American Heart Association, 2025','https://newsroom.heart.org/news/updated-cpr-guidelines-tackle-choking-response-opioid-related-emergencies-and-a-revised-chain-of-survival'],['Red Cross','https://www.redcross.org/take-a-class/resources/learn-first-aid/infant-choking']]
+} as const
+export const demoSources={
+ Coin:'https://www.usmint.gov/learn/coins-and-medals/circulating-coins/dime/',
+ 'Golf ball':'https://www.usga.org/equipment-standards/equipment-rules-2019/equipment-rules/part-4-rule-4.html',
+ 'Small brick':'https://www.brickowl.com/help/lego-size-chart',
+ Crayon:'https://www.crayola.com/faqs/where-can-i-buy-crayola-crayons-in-bulk-and-individual-single-colors-sizes-in-the-u-s-faq',
+ Grape:'https://en.greekcompany.pl/grapes/',
+ 'Large block':'https://www.pk-pro.de/PK-Wooden-Display-Cube-60x60x60mm',
+}

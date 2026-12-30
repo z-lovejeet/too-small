@@ -1,8 +1,7 @@
 import { renderToStaticMarkup } from 'react-dom/server'
 import { expect, test } from 'vitest'
-import { App } from '../../src/App'
+import { Brand } from '../../src/ui/Brand'
 
-test('the opening page shows only the name as text', () => {
-  const page = renderToStaticMarkup(<App />)
-  expect(page.replace(/<[^>]*>/g, '')).toBe('Too Small?')
+test('the name reads correctly without styling', () => {
+  expect(renderToStaticMarkup(<Brand />).replace(/<[^>]*>/g, '')).toBe('Too Small?')
 })

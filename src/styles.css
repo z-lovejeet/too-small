@@ -13,17 +13,8 @@ body {
   margin: 0;
 }
 
-.splash {
-  box-sizing: border-box;
-  min-height: 100svh;
-  padding: 24px 12px;
-  display: grid;
-  place-items: center;
-  align-content: center;
-  gap: 40px;
-}
 
-.splash h1 {
+.title {
   margin: 0;
   font-size: 54px;
   font-weight: 800;
@@ -31,7 +22,7 @@ body {
   letter-spacing: -0.04em;
 }
 
-.brand span, .splash h1 span {
+.brand span, .title span {
   display: inline-block;
   box-sizing: border-box;
   width: 0.52em;
@@ -44,7 +35,7 @@ body {
   overflow: hidden;
 }
 
-.brand span + span, .splash h1 span + span {
+.brand span + span, .title span + span {
   width: 0.67em;
   margin-left: 0.06em;
   vertical-align: -0.03em;
@@ -77,3 +68,65 @@ input[type=range]{accent-color:var(--red);min-width:0;flex:1;height:56px}
 .answers{align-items:stretch}
 .answers button{flex:1}
 .answers+.link{margin-top:-12px}
+main:focus{outline:none;box-shadow:none}
+header a{text-decoration:none}
+.btn{display:grid;place-items:center;border:3px solid currentColor;min-height:56px;border-radius:14px;text-decoration:none}
+.home{gap:10px;max-width:460px}
+.title .brand{font-size:inherit}
+.hero{flex:1;display:grid;place-items:center;margin:0 -16px}
+.hero .ring{margin:0}
+.home h2{font-size:25px}
+nav{display:flex;justify-content:space-around;font-size:16px}
+.emergency{display:block;text-align:center;font-size:16px;margin-top:auto;padding:10px 0 0}
+.shape,.help{display:grid;text-align:left;gap:12px}
+.shape h1{font-size:28px}
+.shape button:not(.link){display:grid;grid-template-columns:30% 1fr;align-items:center;min-height:84px;text-align:left;gap:10px}
+.shape i{width:50px;aspect-ratio:1;background:currentColor;justify-self:center;border-radius:7px}
+.shape .ball{border-radius:50%}
+.shape .stick{width:100%;aspect-ratio:5;border-radius:16px;transform:rotate(-22deg)}
+.surface{min-height:100svh}
+.yellow{background:var(--yellow)}
+.result{text-align:left}
+.surface:is(.red,.blue) .brand span{border-color:white}
+.result h1{font-size:54px;line-height:1.02;letter-spacing:-.04em}
+.result p,.help p{font-size:20px}
+.result .note{font-size:16px;padding:12px 0;border-block:2px solid}
+.note button{display:block}
+.comparison{display:flex;justify-content:center;margin-inline:-16px;background:white;color:var(--ink)}
+.choices{display:flex;gap:6px;flex-wrap:wrap}
+.choices button{font-size:16px;padding:4px 10px;border-radius:28px;border-width:2px}
+.next{background:white;color:var(--ink);margin-top:auto;border:none}
+.next+.emergency{margin-top:0}
+.food{aspect-ratio:1;background:var(--ink)}
+.calls{display:flex;gap:6px}
+.calls a{background:var(--red);color:white;text-align:center;flex:1;border-radius:12px;padding:8px 0;font-size:26px}
+small{display:block;font-size:16px}
+.demo img{align-self:center}
+.demo-items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:8px}
+.demo-items button,.drop,.drop>div{display:grid;place-items:center;gap:10px}
+.demo-items button{cursor:grab;font-size:16px;overflow:auto}
+.drop{min-height:190px}
+.drop>div{display:flex;justify-content:center;align-items:center;aspect-ratio:1;border:solid var(--red);border-radius:50%}
+.obj{display:block;background:var(--blue);border-radius:5px;flex:none}
+.item0,.item1,.item4{border-radius:50%;background:#b2bcd4;border:3px solid var(--ink)}
+.item1{background:#e8ecf6}
+.item4{background:#8e347a}
+.item3{background:var(--yellow);border:2px solid var(--ink)}
+select,textarea{font:inherit}
+.print .print{display:none}
+@media print{
+ main.print{display:block;padding:0;max-width:none}
+ main.print>:not(.print){display:none}
+ .print .print{display:block;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .print section{break-inside:avoid}
+ .print section+section{break-before:page}
+ .print h2{font-size:40px}
+ .holes{display:flex;justify-content:space-evenly;margin:10mm 0}
+ .holes i{box-sizing:content-box;display:block;margin:0 auto 4mm;border:solid var(--red);border-radius:50%;aspect-ratio:1}
+ .outline{border:.4mm solid;height:85.6mm;display:grid;place-items:center;margin:4mm auto}
+ .print img{width:28mm}
+}
+@media(prefers-reduced-motion:no-preference){
+ .look .round circle{animation:grow 250ms ease-out}
+ @keyframes grow{from{r:var(--initial-radius)}}
+}
