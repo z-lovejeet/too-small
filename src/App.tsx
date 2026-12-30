@@ -1,11 +1,14 @@
-export function App() {
-  return (
-    <main>
-      <h1 aria-label="Too Small?">T<span>o</span><span>o</span> Small?</h1>
-      {/* Decorative only. A measurement needs the card setup. */}
-      <svg width="296" height="296" aria-hidden="true">
-        <circle cx="148" cy="148" r="136" fill="none" stroke="var(--red)" strokeWidth="24" />
-      </svg>
-    </main>
-  )
+import {Splash} from './screens/Splash'
+import {Setup} from './screens/Setup'
+import {Look} from './screens/Look'
+import {Brand} from './ui/Brand'
+import {useDisplay} from './useDisplay'
+
+function First(){
+ const display=useDisplay()
+ if(!display.scale)return <Setup display={display} done={()=>{}}/>
+ return <main><header><Brand/>1 of 10</header><Look display={display} first answer={()=>{}}/></main>
+}
+export function App(){
+ return typeof location!=='undefined'&&location.hash==='#/ring'?<First/>:<Splash/>
 }

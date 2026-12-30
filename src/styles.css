@@ -13,7 +13,7 @@ body {
   margin: 0;
 }
 
-main {
+.splash {
   box-sizing: border-box;
   min-height: 100svh;
   padding: 24px 12px;
@@ -23,7 +23,7 @@ main {
   gap: 40px;
 }
 
-h1 {
+.splash h1 {
   margin: 0;
   font-size: 54px;
   font-weight: 800;
@@ -31,7 +31,7 @@ h1 {
   letter-spacing: -0.04em;
 }
 
-h1 span {
+.brand span, .splash h1 span {
   display: inline-block;
   box-sizing: border-box;
   width: 0.52em;
@@ -44,8 +44,36 @@ h1 span {
   overflow: hidden;
 }
 
-h1 span + span {
+.brand span + span, .splash h1 span + span {
   width: 0.67em;
   margin-left: 0.06em;
   vertical-align: -0.03em;
 }
+*{box-sizing:border-box}
+body{font-size:18px;line-height:1.32}
+main{min-height:100svh;max-width:620px;margin:auto;display:flex;flex-direction:column;padding:14px 16px;text-align:center;gap:12px}
+h1,h2,p{margin:0}
+h1,h2{font-size:21px;line-height:1.3;font-weight:800}
+a,button,input{font:inherit;color:inherit}
+a,button{font-weight:800}
+button{border:3px solid currentColor;border-radius:14px;min-height:56px;background:none;cursor:pointer;line-height:1.2;padding:9px}
+button:disabled{opacity:.55}
+button:active{opacity:.8}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;box-shadow:0 0 0 6px var(--yellow)}
+.ink,.red,.blue{background:var(--ink);color:white;border-color:transparent}
+.red{background:var(--red)}
+.blue{background:var(--blue)}
+.link{border:0;text-decoration:underline;font-size:17px;font-weight:600}
+header,.adjust,.answers{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{font-size:16px;font-weight:600;margin-bottom:14px}
+.brand{font-size:23px;letter-spacing:-.04em;font-weight:800;line-height:1.1}
+.setup{gap:8px}
+.setup p{font-size:16px}
+.guide{margin-inline:-16px;display:flex;justify-content:center;overflow:hidden;flex:1 0 150px;max-height:60svh}
+.card{flex:none;display:grid;place-items:center;border:4px solid var(--red);border-radius:15px;font-weight:800}
+.adjust button{font-size:28px;width:56px}
+input[type=range]{accent-color:var(--red);min-width:0;flex:1;height:56px}
+.ring{align-self:center;flex:none;pointer-events:none;touch-action:none;margin:4px -16px 14px}
+.answers{align-items:stretch}
+.answers button{flex:1}
+.answers+.link{margin-top:-12px}
